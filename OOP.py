@@ -1,8 +1,8 @@
-from pes import Pes
+from pes import Pes, PsiaRasa
 from pan import Pan
 
-pes1 = Pes(name = "Ales", race = "Buldocek", color = "Cierna", age = 11)
-pes2 = Pes(name = "Peny", race = "Retriver", color = "Zlata", age = 6)
+pes1 = Pes(name = "Ales", race = PsiaRasa.BULDOCEK, color = "Cierna", age = 11)
+pes2 = Pes(name = "Peny", race = PsiaRasa.RETRIEVER, color = "Zlata", age = 6)
 pes3 = Pes(name = "Carl", race = "Dalmatin", color = "Biela", age = 10)
 
 # pes1.stekaj()   #zavola psa ktoremu sme pri priradzovani priradili meno Ales
